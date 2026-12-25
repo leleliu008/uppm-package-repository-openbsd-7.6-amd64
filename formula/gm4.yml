@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
-version: 1.4.19 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2025.07.24/gm4-1.4.19-openbsd-7.6-amd64.release.tar.xz 
-bin-sha: 04f65c31338b9a7340460a1bbafabff4cddd9eca6672cdb663bf291f3d6fd6f3
+version: 1.4.21
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2026.12.25/gm4-1.4.21-openbsd-7.6-amd64.release.tar.xz
+bin-sha: b1b97b5cd439a74684b7796187ee0323d9969948d4e78b187110bd1a099887d4
