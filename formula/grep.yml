@@ -1,5 +1,5 @@
 summary: GNU grep, egrep and fgrep
 webpage: https://www.gnu.org/software/grep
 version: 3.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2026.12.25/grep-3.12-openbsd-7.6-amd64.release.tar.xz
-bin-sha: 79852c85b70f5c2e68d5c160d8d4f212b327343915e59cab20cff64851ea22cc
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2027.01.01/grep-3.12-openbsd-7.6-amd64.release.tar.xz
+bin-sha: 8a58d9fe2e7e10352baa7a68b6961461319b253cbe36a4b721fb54c4b2024a85

@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2026.12.25/cmake-3.31.12-openbsd-7.6-amd64.release.tar.xz
-bin-sha: 800dc0f42f1537edf93fa0f5057bae49c71c8d44aca3e68457e6d83e88b50f51
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2027.01.01/cmake-3.31.12-openbsd-7.6-amd64.release.tar.xz
+bin-sha: 6ab0c38fcb8e48176563dca79700a35e620dff9762b49e102a0475af623b36f4

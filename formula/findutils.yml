@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
 version: 4.11.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2026.12.25/findutils-4.11.0-openbsd-7.6-amd64.release.tar.xz
-bin-sha: dd419df4b6a75060f91e8292ee35a494ea21f996d50462cd774929c4a98a37a6
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.6-amd64/releases/download/2027.01.01/findutils-4.11.0-openbsd-7.6-amd64.release.tar.xz
+bin-sha: 731a4bcc42ad7168b9310edf096a3d2edfff525141bd6e677743e09095841dbd
